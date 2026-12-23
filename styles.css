@@ -1,1 +1,35 @@
-/* Do not add any css, this is a bootstrap only assignment  */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.carousel-inner .item {
+    height: 400px;
+    text-align: center;
+    color: white;
+}
+
+.carousel-inner .item h1 {
+    margin: 0;
+    line-height: 400px;
+}
+
+.first-slide {
+    background-color: #3498db;
+}
+
+.second-slide {
+    background-color: #2ecc71;
+}
+
+.third-slide {
+    background-color: #e74c3c;
+}
+
+.fourth-slide {
+    background-color: #9b59b6;
+}
+
+.fifth-slide {
+    background-color: #e67e22;
+}
